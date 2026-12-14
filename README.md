@@ -44,5 +44,5 @@ npm run dev
 
 ## Équipe
 
-- Enzo (@LOGIN)
+- Enzo (@peakthedev-art)
 - Matéo (@mdeguil)
