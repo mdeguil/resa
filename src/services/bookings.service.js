@@ -5,9 +5,10 @@ const CLOSING_HOUR = 18;
 const MAX_DURATION_MS = 4 * 60 * 60 * 1000;
 
 class BookingRuleError extends Error {
-  constructor(message) {
+  constructor(message, status = 400) {
     super(message);
     this.code = "BOOKING_RULE";
+    this.status = status;
   }
 }
 
@@ -45,7 +46,7 @@ function checkRules(booking, existing) {
     ),
   );
   if (clash) {
-    throw new BookingRuleError(`Créneau déjà réservé : ${clash.title}`);
+    throw new BookingRuleError(`Créneau déjà réservé : ${clash.title}`, 409);
   }
 }
 
