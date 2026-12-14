@@ -39,8 +39,10 @@ npm run dev
 - **Commits** : [Conventional Commits](https://www.conventionalcommits.org/fr/) — `type(portée optionnelle): description` (ex. `feat: annuler une réservation`, `fix(api): refuser end_at < start_at`). Types : `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`…
 - **Pull requests** : une PR par ticket, relue et approuvée par au moins une autre personne avant fusion. La description contient `Closes #n` pour fermer le ticket automatiquement.
 - **Fusion** : en **squash merge** uniquement — un ticket = un commit sur `main`.
+- **Tickets et PR** : un ticket est pris quand il respecte la [Definition of Ready](docs/definition-of-ready.md), et terminé quand il respecte la [Definition of Done](docs/definition-of-done.md) (reprise dans le modèle de PR).
 - **Hooks Git** : installés automatiquement par `npm install` (script `prepare` → Husky). Le hook `commit-msg` lance commitlint et refuse tout message qui ne respecte pas Conventional Commits.
 
 ## Équipe
+
 - Enzo (@LOGIN)
 - Matéo (@mdeguil)
